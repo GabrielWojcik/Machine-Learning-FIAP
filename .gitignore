@@ -1,0 +1,22 @@
+# Ambiente virtual
+.venv/
+
+# Imagens de raio-X (parte EXTRA, ~1,3 GB) – grandes demais para o Git
+data/extra/
+__MACOSX/
+
+# Enunciado do desafio (material da FIAP, não deve ser publicado)
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

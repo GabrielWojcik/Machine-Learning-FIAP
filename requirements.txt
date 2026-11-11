@@ -1,0 +1,17 @@
+# Manipulação de dados
+pandas==3.1.1
+numpy==2.5.4
+
+# Machine Learning (pré-processamento, modelos, métricas, feature importance)
+scikit-learn==1.9.1
+
+# Visualização
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Interpretabilidade dos modelos
+shap==0.54.1
+
+# Ambiente de notebooks
+jupyter==1.1.1
+ipykernel==7.4.0
